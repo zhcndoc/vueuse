@@ -24,13 +24,14 @@ import { watch } from 'vue'
 
 const { inc, count } = useCounter()
 
-const { idle, lastActive, reset } = useIdle(5 * 60 * 1000) // 5 分钟
+const { idle, lastActive, reset } = useIdle(5 * 60 * 1000) // 5 min
 
 watch(idle, (idleValue) => {
   if (idleValue) {
     inc()
     console.log(`触发了 ${count.value} 次`)
     reset() // 重新启动空闲计时器。不会更改 lastActive 值
+    // reset(true) // also sets lastActive to now
   }
 })
 ```

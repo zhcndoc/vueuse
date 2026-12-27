@@ -23,6 +23,17 @@ const obj = reactive({
 const picked = reactiveOmit(obj, 'x', 'elementX') // { y: number, elementY: number }
 ```
 
+传入键名时，`reactiveOmit` 返回源对象的实时视图。读取、写入、删除、`in` 检查和枚举操作都会作用于源对象，并且这些操作都不会看到被省略的键：
+
+```ts
+picked.y = 10 // sets `obj.y`
+
+'x' in picked // false
+Object.keys(picked) // ['y', 'elementY']
+```
+
+该视图保留源对象的响应性。例如，从组件 props 中省略部分键后的结果仍然是浅响应式的，并且在开发环境中与 props 一样只读。
+
 ### 条件用法
 
 ```ts

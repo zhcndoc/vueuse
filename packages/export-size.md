@@ -1,8 +1,8 @@
 # 导出体积
 
 由 [export-size](https://github.com/antfu/export-size) 生成<br>
-版本：15.0.0<br>
-日期：2026-09-16T08:14:54.898Z
+版本：15.1.0<br>
+日期：2026-11-20T07:59:19.782Z
 
 > 请注意，这是每个单独 API 的打包尺寸（不包括 Vue）。由于我们在每个函数之下都有大量共享的实用工具，因此导入两个不同的函数并不意味着打包尺寸会是它们的总和（通常会更小）。根据你使用的打包器和压缩器，最终结果可能会有所不同，此列表仅供参考。
 
@@ -13,13 +13,13 @@
 | `useDark`                         | 3.24 kB     |
 | `useColorMode`                    | 3.14 kB     |
 | `useInfiniteScroll`               | 2.98 kB     |
-| `createFetch`                     | 2.67 kB     |
+| `createFetch`                     | 2.68 kB     |
 | `useParallax`                     | 2.39 kB     |
 | `useWindowScroll`                 | 2.34 kB     |
 | `useScroll`                       | 2.32 kB     |
-| `useFetch`                        | 2.29 kB     |
-| `useMediaControls`                | 2.29 kB     |
-| `useVirtualList`                  | 2.03 kB     |
+| `useMediaControls`                | 2.31 kB     |
+| `useFetch`                        | 2.3 kB      |
+| `useVirtualList`                  | 2.05 kB     |
 | `useDraggable`                    | 2.03 kB     |
 | `useSessionStorage`               | 2.02 kB     |
 | `useLocalStorage`                 | 2.02 kB     |
@@ -28,12 +28,12 @@
 | `useAnimate`                      | 1.74 kB     |
 | `useScreenSafeArea`               | 1.73 kB     |
 | `useBreakpoints`                  | 1.7 kB      |
-| `useWebSocket`                    | 1.59 kB     |
+| `useWebSocket`                    | 1.61 kB     |
 | `useClipboard`                    | 1.56 kB     |
 | `useStorageAsync`                 | 1.51 kB     |
+| `useThrottledRefHistory`          | 1.51 kB     |
 | `useUrlSearchParams`              | 1.51 kB     |
-| `useThrottledRefHistory`          | 1.49 kB     |
-| `useDebouncedRefHistory`          | 1.49 kB     |
+| `useDebouncedRefHistory`          | 1.5 kB      |
 | `useGamepad`                      | 1.48 kB     |
 | `useWindowSize`                   | 1.46 kB     |
 | `usePointerLock`                  | 1.43 kB     |
@@ -43,9 +43,9 @@
 | `usePointerSwipe`                 | 1.3 kB      |
 | `useDevicesList`                  | 1.27 kB     |
 | `useMagicKeys`                    | 1.25 kB     |
+| `useRefHistory`                   | 1.25 kB     |
 | `useDevicePixelRatio`             | 1.23 kB     |
-| `useRefHistory`                   | 1.23 kB     |
-| `useIdle`                         | 1.22 kB     |
+| `useIdle`                         | 1.23 kB     |
 | `useImage`                        | 1.21 kB     |
 | `useFullscreen`                   | 1.21 kB     |
 | `useWebNotification`              | 1.2 kB      |
@@ -56,7 +56,7 @@
 | `usePreferredReducedTransparency` | 1.18 kB     |
 | `useActiveElement`                | 1.18 kB     |
 | `usePreferredDark`                | 1.17 kB     |
-| `useEventSource`                  | 1.15 kB     |
+| `useEventSource`                  | 1.16 kB     |
 | `useElementHover`                 | 1.14 kB     |
 | `useMediaQuery`                   | 1.13 kB     |
 | `useDropZone`                     | 1.11 kB     |
@@ -65,27 +65,27 @@
 | `onClickOutside`                  | 1.06 kB     |
 | `useOffsetPagination`             | 1.04 kB     |
 | `useWakeLock`                     | 1.04 kB     |
+| `useElementSize`                  | 1.04 kB     |
 | `useBluetooth`                    | 1.03 kB     |
 | `useMouse`                        | 1.03 kB     |
 | `onLongPress`                     | 1.01 kB     |
 | `useClipboardItems`               | 1.01 kB     |
-| `useElementSize`                  | 1.01 kB     |
 | `useTransition`                   | 1 kB        |
 | `useDateFormat`                   | 988 B       |
 | `usePointer`                      | 974 B       |
 | `useAsyncState`                   | 962 B       |
 | `useTextareaAutosize`             | 956 B       |
 | `useSwipe`                        | 949 B       |
+| `useElementOverflow`              | 939 B       |
 | `useTitle`                        | 929 B       |
 | `useOnline`                       | 920 B       |
-| `useElementOverflow`              | 913 B       |
 | `useNetwork`                      | 907 B       |
 | `useBroadcastChannel`             | 892 B       |
 | `useDisplayMedia`                 | 884 B       |
 | `usePermission`                   | 873 B       |
 | `useWebWorkerFn`                  | 863 B       |
+| `useBattery`                      | 828 B       |
 | `useBrowserLocation`              | 818 B       |
-| `useBattery`                      | 815 B       |
 | `useCssVar`                       | 815 B       |
 | `useTextDirection`                | 803 B       |
 | `useWebMCP`                       | 803 B       |
@@ -115,15 +115,16 @@
 | `transition`                      | 688 B       |
 | `syncRef`                         | 682 B       |
 | `useElementByPoint`               | 681 B       |
+| `reactiveOmit`                    | 681 B       |
 | `useKeyModifier`                  | 664 B       |
 | `useUserMedia`                    | 654 B       |
 | `usePageLeave`                    | 651 B       |
 | `useIntersectionObserver`         | 642 B       |
+| `watchTriggerable`                | 632 B       |
 | `useDocumentVisibility`           | 621 B       |
 | `useWindowFocus`                  | 618 B       |
 | `usePreferredLanguages`           | 612 B       |
 | `useStyleTag`                     | 610 B       |
-| `watchTriggerable`                | 608 B       |
 | `until`                           | 600 B       |
 | `debouncedWatch`                  | 599 B       |
 | `createReusableTemplate`          | 598 B       |
@@ -138,7 +139,7 @@
 | `watchThrottled`                  | 567 B       |
 | `refThrottled`                    | 566 B       |
 | `useMutationObserver`             | 562 B       |
-| `useCountdown`                    | 554 B       |
+| `useCountdown`                    | 560 B       |
 | `useGeolocation`                  | 545 B       |
 | `useTimestamp`                    | 543 B       |
 | `useDebounceFn`                   | 526 B       |
@@ -154,15 +155,15 @@
 | `useManualRefHistory`             | 505 B       |
 | `useScrollLock`                   | 496 B       |
 | `useVModel`                       | 485 B       |
+| `ignorableWatch`                  | 475 B       |
 | `useParentElement`                | 468 B       |
 | `reactivePick`                    | 466 B       |
-| `ignorableWatch`                  | 460 B       |
+| `watchIgnorable`                  | 462 B       |
 | `formatTimeAgoIntl`               | 457 B       |
 | `useInterval`                     | 457 B       |
 | `useRafFn`                        | 452 B       |
 | `useVibrate`                      | 450 B       |
 | `useCycleList`                    | 449 B       |
-| `watchIgnorable`                  | 445 B       |
 | `useFavicon`                      | 437 B       |
 | `controlledRef`                   | 418 B       |
 | `useConfirmDialog`                | 414 B       |
@@ -171,7 +172,6 @@
 | `refWithControl`                  | 407 B       |
 | `useTimeout`                      | 401 B       |
 | `debounceFilter`                  | 399 B       |
-| `reactiveOmit`                    | 391 B       |
 | `asyncComputed`                   | 389 B       |
 | `createTemplatePromise`           | 388 B       |
 | `usePerformanceObserver`          | 387 B       |
@@ -186,13 +186,13 @@
 | `useShare`                        | 339 B       |
 | `TransitionPresets`               | 332 B       |
 | `useSorted`                       | 332 B       |
+| `useArrayDifference`              | 331 B       |
 | `useTimeoutFn`                    | 327 B       |
 | `useCssSupports`                  | 325 B       |
 | `useEventBus`                     | 324 B       |
 | `useWebWorker`                    | 319 B       |
 | `reactifyObject`                  | 317 B       |
 | `provideSSRWidth`                 | 313 B       |
-| `useArrayDifference`              | 309 B       |
 | `useCloned`                       | 297 B       |
 | `pausableFilter`                  | 295 B       |
 | `toRefs`                          | 295 B       |
@@ -319,9 +319,9 @@
 
 | 函数                          | 最小+gzip 大小 |
 | --------------------------------- | ----------- |
-| `vElementOverflow`                | 1.25 kB     |
+| `vElementOverflow`                | 1.27 kB     |
+| `vMouseInElement`                 | 1.01 kB     |
 | `UseDraggable`                    | 798 B       |
-| `vMouseInElement`                 | 737 B       |
 | `UseDark`                         | 714 B       |
 | `UseObjectUrl`                    | 659 B       |
 | `UseVirtualList`                  | 618 B       |
@@ -384,7 +384,7 @@
 
 <kbd>@vueuse/math</kbd>
 
-| 函数                  | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | ------------------------- | ----------- |
 | `useClamp`                | 222 B       |
 | `usePrecision`            | 217 B       |
@@ -410,13 +410,13 @@
 
 <kbd>@vueuse/nuxt</kbd>
 
-| 函数  | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | --------- | ----------- |
-| `default` | 890 B       |
+| `default` | 886 B       |
 
 <kbd>@vueuse/router</kbd>
 
-| 函数         | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | ---------------- | ----------- |
 | `useRouteParams` | 513 B       |
 | `useRouteQuery`  | 500 B       |
@@ -424,7 +424,7 @@
 
 <kbd>@vueuse/integrations</kbd>
 
-| 函数            | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | ------------------- | ----------- |
 | `useAxios`          | 1.27 kB     |
 | `useAsyncValidator` | 1.03 kB     |
@@ -445,7 +445,7 @@
 
 <kbd>@vueuse/rxjs</kbd>
 
-| 函数                   | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | -------------------------- | ----------- |
 | `useExtractedObservable`   | 339 B       |
 | `useSubject`               | 252 B       |
@@ -458,7 +458,7 @@
 
 <kbd>@vueuse/firebase</kbd>
 
-| 函数       | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | -------------- | ----------- |
 | `useFirestore` | 657 B       |
 | `useRTDB`      | 237 B       |
@@ -466,7 +466,7 @@
 
 <kbd>@vueuse/electron</kbd>
 
-| 函数               | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | ---------------------- | ----------- |
 | `useIpcRenderer`       | 490 B       |
 | `useZoomFactor`        | 317 B       |
@@ -476,12 +476,13 @@
 
 <kbd>@vueuse/shared</kbd>
 
-| 函数                    | 最小+gzip 大小 |
+| 函数                          | 最小+gzip 大小 |
 | --------------------------- | ----------- |
 | `useDateFormat`             | 988 B       |
 | `formatDate`                | 759 B       |
 | `syncRef`                   | 682 B       |
-| `watchTriggerable`          | 608 B       |
+| `reactiveOmit`              | 681 B       |
+| `watchTriggerable`          | 632 B       |
 | `until`                     | 600 B       |
 | `debouncedWatch`            | 599 B       |
 | `watchDebounced`            | 589 B       |
@@ -497,23 +498,22 @@
 | `pausableWatch`             | 517 B       |
 | `watchPausable`             | 509 B       |
 | `useThrottleFn`             | 508 B       |
+| `ignorableWatch`            | 475 B       |
 | `reactivePick`              | 466 B       |
-| `ignorableWatch`            | 460 B       |
+| `watchIgnorable`            | 462 B       |
 | `useInterval`               | 457 B       |
-| `watchIgnorable`            | 445 B       |
 | `controlledRef`             | 418 B       |
 | `createInjectionState`      | 410 B       |
 | `refWithControl`            | 407 B       |
 | `useTimeout`                | 401 B       |
 | `debounceFilter`            | 399 B       |
-| `reactiveOmit`              | 391 B       |
 | `watchAtMost`               | 379 B       |
 | `useIntervalFn`             | 368 B       |
 | `throttleFilter`            | 365 B       |
 | `useArrayIncludes`          | 354 B       |
+| `useArrayDifference`        | 331 B       |
 | `useTimeoutFn`              | 327 B       |
 | `reactifyObject`            | 317 B       |
-| `useArrayDifference`        | 309 B       |
 | `pausableFilter`            | 295 B       |
 | `toRefs`                    | 295 B       |
 | `createDisposableDirective` | 291 B       |

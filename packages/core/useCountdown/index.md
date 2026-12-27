@@ -1,5 +1,5 @@
 ---
-category: 时间
+category: Time
 ---
 
 # useCountdown
@@ -16,8 +16,8 @@ const { remaining, start, stop, pause, resume } = useCountdown(countdownSeconds,
   onComplete() {
 
   },
-  onTick() {
-
+  onTick(remaining) {
+    console.log(remaining)
   }
 })
 ```
